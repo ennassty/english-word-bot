@@ -1,0 +1,30 @@
+name: Daily English Word
+
+on:
+  schedule:
+    # Каждый день в 9:00 по Москве (UTC+3 = 06:00 UTC)
+    # Чтобы изменить время: https://crontab.guru
+    - cron: '0 6 * * *'
+  workflow_dispatch:  # Кнопка ручного запуска для теста
+
+jobs:
+  send-word:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Send daily word
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_IDS: ${{ secrets.CHAT_IDS }}
+        run: python bot.py
