@@ -5,6 +5,7 @@ WORDS = [
         "translation": "игнорировать / внезапно пропасть",
         "context": "Когда кто-то резко перестаёт отвечать на сообщения — просто исчезает без объяснений. Используют про романтику, дружбу и даже рабочие контакты.",
         "example": "He totally ghosted me after our second date.",
+        "task": "Он перестал отвечать после нашего первого свидания.",
     },
     {
         "word": "vibe",
@@ -12,6 +13,7 @@ WORDS = [
         "translation": "атмосфера / чувствовать",
         "context": "Как существительное — энергия места или человека. Как глагол — наслаждаться моментом или хорошо ладить с кем-то.",
         "example": "This café has such a good vibe.",
+        "task": "В этом месте очень хорошая атмосфера.",
     },
     {
         "word": "lowkey",
@@ -19,6 +21,7 @@ WORDS = [
         "translation": "немного / тихонько / если честно",
         "context": "Используют когда хотят сказать что-то немного стыдное или скромное. Как 'между нами' или 'не буду кричать об этом, но...'",
         "example": "I lowkey love that song even though it's cheesy.",
+        "task": "Я втихую обожаю этот сериал.",
     },
     {
         "word": "highkey",
@@ -26,6 +29,7 @@ WORDS = [
         "translation": "очень / открыто / явно",
         "context": "Противоположность lowkey — когда ты не скрываешь свои чувства и говоришь прямо.",
         "example": "I highkey need a vacation right now.",
+        "task": "Я очень хочу пиццу прямо сейчас.",
     },
     {
         "word": "slay",
@@ -33,6 +37,7 @@ WORDS = [
         "translation": "быть крутым / выглядеть потрясающе",
         "context": "Говорят когда кто-то выглядит невероятно или делает что-то на высшем уровне. Часто как комплимент.",
         "example": "You absolutely slayed that presentation.",
+        "task": "Она выглядела потрясающе на вечеринке.",
     },
     {
         "word": "no cap",
@@ -40,6 +45,7 @@ WORDS = [
         "translation": "без шуток / серьёзно / честно",
         "context": "Используют в конце фразы чтобы подчеркнуть: 'я не вру, это правда'. Как 'реально говорю'.",
         "example": "That was the best pizza I've ever had, no cap.",
+        "task": "Это был лучший концерт в моей жизни, без шуток.",
     },
     {
         "word": "bussin",
@@ -47,6 +53,7 @@ WORDS = [
         "translation": "очень вкусный / огонь",
         "context": "Изначально про еду, которая просто бомба. Теперь используют и про другие хорошие вещи.",
         "example": "Bro, this ramen is bussin.",
+        "task": "Этот бургер просто огонь.",
     },
     {
         "word": "rizz",
@@ -54,6 +61,7 @@ WORDS = [
         "translation": "харизма / умение очаровывать",
         "context": "Природная способность привлекать людей своим обаянием. Можно сказать 'he has rizz' или 'he rizzed her up'.",
         "example": "He walked in and immediately started rizzin' everyone up.",
+        "task": "У него столько обаяния — все вокруг него.",
     },
     {
         "word": "situationship",
@@ -61,6 +69,7 @@ WORDS = [
         "translation": "неопределённые отношения",
         "context": "Когда двое ведут себя как пара, но официально ничего не объявляли. Не друзья, но и не вместе.",
         "example": "We've been in a situationship for six months and I don't know what we are.",
+        "task": "Мы уже три месяца вместе, но я не знаю, кем мы друг другу приходимся.",
     },
     {
         "word": "delulu",
@@ -68,6 +77,7 @@ WORDS = [
         "translation": "витающий в облаках / живёт в своей голове",
         "context": "Сокращение от 'delusional'. Про человека (или себя), у кого нереалистичные ожидания, особенно в романтике.",
         "example": "She thinks he likes her back — she's being a little delulu.",
+        "task": "Она думает, что он влюблён в неё — она немного не от мира сего.",
     },
     {
         "word": "it's giving",
@@ -75,6 +85,7 @@ WORDS = [
         "translation": "это выглядит как... / это напоминает...",
         "context": "Используют чтобы описать атмосферу или образ чего-то. 'It's giving summer' = это похоже на лето по ощущению.",
         "example": "That outfit is giving old Hollywood glamour.",
+        "task": "Этот интерьер напоминает парижское кафе.",
     },
     {
         "word": "understood the assignment",
@@ -82,6 +93,7 @@ WORDS = [
         "translation": "справился на отлично / понял задачу",
         "context": "Когда кто-то сделал именно то, что нужно, и сделал это идеально. Большой комплимент.",
         "example": "She showed up in a full costume — she understood the assignment.",
+        "task": "Он пришёл в идеальном костюме — явно понял задачу.",
     },
     {
         "word": "main character",
@@ -89,6 +101,7 @@ WORDS = [
         "translation": "главный герой",
         "context": "Когда человек живёт так, будто он в кино — уверенно, ярко, всё вокруг него. Обычно комплимент.",
         "example": "She walked in slow motion to her car. Total main character moment.",
+        "task": "Она вошла в комнату и все обернулись. Полный эффект главного героя.",
     },
     {
         "word": "era",
@@ -96,6 +109,7 @@ WORDS = [
         "translation": "период / эпоха / фаза",
         "context": "Фраза 'I'm in my ___ era' значит, что ты сейчас находишься в определённой жизненной фазе и полностью ей соответствуешь.",
         "example": "I'm in my fitness era — gym every single day.",
+        "task": "Я сейчас в своей эпохе саморазвития — книги, спорт, ранний подъём.",
     },
     {
         "word": "sus",
@@ -103,6 +117,7 @@ WORDS = [
         "translation": "подозрительный / странный",
         "context": "Сокращение от 'suspicious'. Говорят когда что-то кажется ненормальным, нечестным или просто странным.",
         "example": "Why did he leave so suddenly? That's kind of sus.",
+        "task": "Почему она так быстро ушла? Это немного подозрительно.",
     },
     {
         "word": "red flag",
@@ -110,6 +125,7 @@ WORDS = [
         "translation": "тревожный знак / красный флаг",
         "context": "Предупреждение о проблемном поведении человека — особенно в отношениях. Что-то, от чего стоит держаться подальше.",
         "example": "He never apologizes for anything — that's a huge red flag.",
+        "task": "Он никогда не признаёт свои ошибки — это огромный красный флаг.",
     },
     {
         "word": "green flag",
@@ -117,6 +133,7 @@ WORDS = [
         "translation": "хороший знак / зелёный флаг",
         "context": "Противоположность red flag — признак того, что человек хороший, надёжный, с ним стоит иметь дело.",
         "example": "He remembered my coffee order from two weeks ago. Definite green flag.",
+        "task": "Она всегда приходит вовремя — это хороший знак.",
     },
     {
         "word": "the ick",
@@ -124,6 +141,7 @@ WORDS = [
         "translation": "внезапное отвращение / ощущение 'фу'",
         "context": "Когда ты был симпатизировал кому-то, и вдруг одна мелочь вызывает резкое отторжение. Это 'the ick'.",
         "example": "He laughed at his own jokes and I just got the ick.",
+        "task": "Он начал смеяться над своими же шутками и у меня сразу появилось отвращение.",
     },
     {
         "word": "salty",
@@ -131,6 +149,7 @@ WORDS = [
         "translation": "обиженный / злопамятный / в осадке",
         "context": "Когда человек всё ещё расстроен из-за чего-то и немного это показывает. Обычно из-за мелочи.",
         "example": "He's still salty about losing that game last week.",
+        "task": "Она всё ещё обижена на то, что произошло на прошлой неделе.",
     },
     {
         "word": "shook",
@@ -138,6 +157,7 @@ WORDS = [
         "translation": "потрясённый / в шоке",
         "context": "Когда что-то тебя так удивило, что ты ещё не оправился. Сильнее чем просто 'surprised'.",
         "example": "I'm absolutely shook — she got the job on her first try.",
+        "task": "Я в полном шоке — он сдал экзамен с первого раза.",
     },
     {
         "word": "extra",
@@ -145,6 +165,7 @@ WORDS = [
         "translation": "чрезмерный / слишком много",
         "context": "Когда кто-то делает что-то чрезмерно, больше чем нужно. Может быть мягкой критикой или шуткой.",
         "example": "She hired a DJ for her cat's birthday — she's so extra.",
+        "task": "Он заказал букет из 100 роз на первое свидание — это слишком.",
     },
     {
         "word": "basic",
@@ -152,6 +173,7 @@ WORDS = [
         "translation": "банальный / слишком обычный",
         "context": "Про человека без оригинальности, который следует самым массовым трендам. Без особого характера.",
         "example": "Pumpkin spice latte and Ugg boots — yeah, she's basic.",
+        "task": "Все её фото одинаковые — она довольно банальная.",
     },
     {
         "word": "petty",
@@ -159,6 +181,7 @@ WORDS = [
         "translation": "мелочный / злопамятный по мелочам",
         "context": "Когда человек зацикливается на мелких обидах и мстит за пустяки. Часто говорят с юмором о себе.",
         "example": "I removed him from my close friends list just to be petty.",
+        "task": "Я удалила её из подписчиков просто из вредности.",
     },
     {
         "word": "toxic",
@@ -166,6 +189,7 @@ WORDS = [
         "translation": "токсичный / вредный",
         "context": "Про поведение или отношения, которые вредят психологически. Сейчас используют очень широко.",
         "example": "That friendship was getting really toxic, so I stepped back.",
+        "task": "Эти отношения были очень токсичными, и я решила уйти.",
     },
     {
         "word": "glow up",
@@ -173,6 +197,7 @@ WORDS = [
         "translation": "расцвести / стать лучшей версией себя",
         "context": "Когда человек сильно изменился к лучшему — внешность, уверенность, жизнь. Часто говорят с гордостью.",
         "example": "She had a huge glow up after high school.",
+        "task": "После университета он очень изменился к лучшему.",
     },
     {
         "word": "hits different",
@@ -180,6 +205,7 @@ WORDS = [
         "translation": "ощущается по-особенному / действует иначе",
         "context": "Когда что-то обычное в особом контексте воспринимается глубже или ярче. Часто про еду, музыку, погоду.",
         "example": "Coffee at 6am before everyone wakes up just hits different.",
+        "task": "Музыка в наушниках поздно ночью ощущается совсем иначе.",
     },
     {
         "word": "sleep on",
@@ -187,6 +213,7 @@ WORDS = [
         "translation": "недооценивать / не замечать",
         "context": "Когда что-то хорошее остаётся незамеченным. 'Don't sleep on it' = обязательно обрати внимание.",
         "example": "Don't sleep on this show — it's genuinely amazing.",
+        "task": "Не недооценивай этот альбом — он просто потрясающий.",
     },
     {
         "word": "flex",
@@ -194,6 +221,7 @@ WORDS = [
         "translation": "хвастаться / показывать",
         "context": "Специально демонстрировать что-то, чем гордишься — вещи, достижения, внешность. Иногда с лёгкой иронией.",
         "example": "He wore his new watch to the gym just to flex.",
+        "task": "Она специально упомянула свою новую машину в разговоре.",
     },
     {
         "word": "drip",
@@ -201,6 +229,7 @@ WORDS = [
         "translation": "стильный образ / крутой вид",
         "context": "Стильная, модная одежда. 'Nice drip' или 'he's got drip' — значит, человек очень хорошо одет.",
         "example": "Bro came to the party with serious drip.",
+        "task": "Он пришёл на встречу очень стильно одетым.",
     },
     {
         "word": "fit",
@@ -208,6 +237,7 @@ WORDS = [
         "translation": "образ / аутфит",
         "context": "Сокращение от 'outfit'. Просто про то, в чём одет человек сегодня.",
         "example": "I love your fit today — where did you get those shoes?",
+        "task": "Мне нравится твой образ сегодня — где ты взяла эти джинсы?",
     },
     {
         "word": "snatched",
@@ -215,6 +245,7 @@ WORDS = [
         "translation": "безупречный / в отличной форме",
         "context": "Изначально про идеальную фигуру (особенно талию), сейчас про любой безупречный вид в целом.",
         "example": "She showed up looking absolutely snatched.",
+        "task": "Она пришла и выглядела просто безупречно.",
     },
     {
         "word": "clout",
@@ -222,6 +253,7 @@ WORDS = [
         "translation": "влияние / популярность / авторитет",
         "context": "Социальное влияние в интернете или в жизни. 'Clout-chasing' — специально делать что-то ради популярности.",
         "example": "He's dating her for the clout, not because he actually likes her.",
+        "task": "Она делает это только ради популярности в интернете.",
     },
     {
         "word": "stan",
@@ -229,6 +261,7 @@ WORDS = [
         "translation": "быть фанатом / обожатель",
         "context": "Страстно поддерживать кого-то или что-то. Пришло из культуры фандомов, сейчас используют обычно.",
         "example": "I stan this director — every movie she makes is perfect.",
+        "task": "Я огромный фанат этого режиссёра — все его фильмы шедевры.",
     },
     {
         "word": "ship",
@@ -236,6 +269,7 @@ WORDS = [
         "translation": "болеть за пару / хотеть чтобы люди были вместе",
         "context": "Когда ты хочешь, чтобы два человека были вместе в романтических отношениях. Из интернет-культуры.",
         "example": "I totally ship those two — they'd be so cute together.",
+        "task": "Я очень хочу, чтобы они были вместе — они идеально подходят друг другу.",
     },
     {
         "word": "tea",
@@ -243,6 +277,7 @@ WORDS = [
         "translation": "сплетни / инсайдерская информация",
         "context": "'Spill the tea' — рассказать интересные новости или сплетни. 'What's the tea?' — что происходит, расскажи всё.",
         "example": "Okay spill the tea — what happened between them?",
+        "task": "Давай рассказывай — что между ними произошло?",
     },
     {
         "word": "receipts",
@@ -250,6 +285,7 @@ WORDS = [
         "translation": "доказательства / скриншоты",
         "context": "Доказательства того, что кто-то что-то сказал или сделал — обычно скриншоты переписки.",
         "example": "She said she never texted him, but I have the receipts.",
+        "task": "Она говорит, что этого не было, но у меня есть скриншоты.",
     },
     {
         "word": "shade",
@@ -257,6 +293,7 @@ WORDS = [
         "translation": "пассивная агрессия / подкол",
         "context": "Косвенная, завуалированная насмешка. 'Throwing shade' — незаметно укалывать кого-то.",
         "example": "She said 'interesting choice' about my dress. Total shade.",
+        "task": "Она сказала 'ну ладно' про мою стрижку. Явный подкол.",
     },
     {
         "word": "cancel",
@@ -264,6 +301,7 @@ WORDS = [
         "translation": "отменить / бойкотировать",
         "context": "Публично отказаться от поддержки человека из-за его неприемлемых слов или действий.",
         "example": "He got canceled after those old tweets resurfaced.",
+        "task": "Его забойкотировали после того, как всплыли старые посты.",
     },
     {
         "word": "mid",
@@ -271,6 +309,7 @@ WORDS = [
         "translation": "средненький / ничего особенного",
         "context": "Что-то, что не плохое, но и не хорошее — просто посредственное. Довольно жёсткая оценка.",
         "example": "Honestly? That new season was pretty mid.",
+        "task": "Этот фильм был, честно говоря, ничего особенного.",
     },
     {
         "word": "W",
@@ -278,6 +317,7 @@ WORDS = [
         "translation": "победа / успех",
         "context": "'Take a W' или 'that's a W' — когда что-то хорошо получилось. Противоположность L (проигрыш).",
         "example": "Got the job on the first interview — that's a massive W.",
+        "task": "Она сдала экзамен с первого раза — это огромная победа.",
     },
     {
         "word": "L",
@@ -285,6 +325,7 @@ WORDS = [
         "translation": "проигрыш / облом",
         "context": "'Take an L' — потерпеть неудачу или облом. Говорят без злобы, часто с юмором над собой.",
         "example": "I tripped in front of everyone — took a huge L today.",
+        "task": "Я опоздал на автобус на одну минуту. Серьёзный облом.",
     },
     {
         "word": "slap",
@@ -292,6 +333,7 @@ WORDS = [
         "translation": "звучать отлично / бомбить (о музыке)",
         "context": "Только про музыку. Когда трек очень хорош — он 'slaps'. Неформальный комплимент песне.",
         "example": "This new track absolutely slaps.",
+        "task": "Этот новый трек просто бомбит — слушаю его на повторе.",
     },
     {
         "word": "bop",
@@ -299,6 +341,7 @@ WORDS = [
         "translation": "хорошая песня / хит",
         "context": "Заразительная, весёлая песня. Немного мягче чем 'slap' — просто приятная и бодрая.",
         "example": "I don't even know what she's saying but this song is a total bop.",
+        "task": "Я не понимаю слов, но эта песня — настоящий хит.",
     },
     {
         "word": "rent free",
@@ -306,6 +349,7 @@ WORDS = [
         "translation": "не выходит из головы",
         "context": "Полная фраза: 'living rent free in my head' — что-то, о чём ты не можешь перестать думать.",
         "example": "That comment he made has been living rent free in my head for days.",
+        "task": "Этот разговор не выходит у меня из головы уже несколько дней.",
     },
     {
         "word": "touch grass",
@@ -313,6 +357,7 @@ WORDS = [
         "translation": "выйти на улицу / оторваться от телефона",
         "context": "Говорят кому-то (или себе), кто слишком много времени проводит в интернете. Как 'выйди подышать'.",
         "example": "I've been online for 8 hours. I need to go touch grass.",
+        "task": "Я провела весь день в телефоне. Надо выйти на улицу.",
     },
     {
         "word": "doom-scroll",
@@ -320,6 +365,7 @@ WORDS = [
         "translation": "залипнуть в плохих новостях",
         "context": "Компульсивно листать негативные новости или соцсети, даже когда это расстраивает.",
         "example": "I doom-scrolled for an hour before bed and couldn't sleep.",
+        "task": "Я час листала плохие новости перед сном и потом не могла заснуть.",
     },
     {
         "word": "binge",
@@ -327,6 +373,7 @@ WORDS = [
         "translation": "смотреть запоем / запойно что-то делать",
         "context": "Смотреть много серий подряд — 'binge-watch'. Или вообще делать что-то в больших количествах за раз.",
         "example": "We binged the whole season in one weekend.",
+        "task": "Мы посмотрели весь сезон за одну ночь.",
     },
     {
         "word": "drop",
@@ -334,6 +381,7 @@ WORDS = [
         "translation": "выпустить / релиз",
         "context": "Когда выходит новый контент — песня, коллекция, серия. 'She dropped a new album' — она выпустила альбом.",
         "example": "He dropped a surprise single at midnight.",
+        "task": "Она внезапно выпустила новую песню в полночь.",
     },
     {
         "word": "collab",
@@ -341,6 +389,7 @@ WORDS = [
         "translation": "коллаборация / сотрудничество",
         "context": "Совместная работа двух людей, брендов или артистов. Сокращение от 'collaboration'.",
         "example": "They announced a collab and the internet went crazy.",
+        "task": "Они объявили о совместном проекте и интернет сошёл с ума.",
     },
     {
         "word": "DM",
@@ -348,6 +397,7 @@ WORDS = [
         "translation": "личное сообщение / написать в личку",
         "context": "Direct Message — личное сообщение в соцсетях. 'DM me' — напиши мне в личку.",
         "example": "If you want the details, just DM me.",
+        "task": "Если хочешь подробности — напиши мне в личку.",
     },
     {
         "word": "rain check",
@@ -355,6 +405,7 @@ WORDS = [
         "translation": "перенести / не сейчас, но потом",
         "context": "'Can I take a rain check?' — 'можем сделать это в другой раз?'. Вежливый способ отказать, не отказывая.",
         "example": "I can't make it tonight — can I take a rain check?",
+        "task": "Сегодня не могу — можем перенести на другой день?",
     },
     {
         "word": "bail",
@@ -362,6 +413,7 @@ WORDS = [
         "translation": "слиться / соскочить",
         "context": "Отменить планы в последний момент. Может быть из-за усталости, лени или изменения планов.",
         "example": "She bailed on us again — third time this month.",
+        "task": "Он снова слился в последний момент — третий раз за месяц.",
     },
     {
         "word": "flake",
@@ -369,6 +421,7 @@ WORDS = [
         "translation": "не прийти / ненадёжный человек",
         "context": "Тот, кто часто отменяет планы или не появляется. 'He flaked' или 'she's a total flake'.",
         "example": "He said he'd come but I knew he'd flake.",
+        "task": "Она сказала, что придёт, но я знала, что она подведёт.",
     },
     {
         "word": "talking",
@@ -376,6 +429,7 @@ WORDS = [
         "translation": "общаться (в романтическом смысле) / флиртовать",
         "context": "'We're talking' — значит пара находится в стадии знакомства до официальных отношений. Не друзья, но ещё не пара.",
         "example": "Are they dating? — Not officially, they're just talking.",
+        "task": "Они встречаются? — Не официально, они просто общаются.",
     },
     {
         "word": "soft launch",
@@ -383,6 +437,7 @@ WORDS = [
         "translation": "мягкое представление партнёра",
         "context": "Когда в соцсетях появляются намёки на нового партнёра — фото руки, спина, без лица. Ещё не официально.",
         "example": "She posted a soft launch — you can just see his arm.",
+        "task": "Она выложила фото, где видна только его рука. Явное мягкое представление.",
     },
     {
         "word": "hard launch",
@@ -390,6 +445,7 @@ WORDS = [
         "translation": "официальное представление партнёра",
         "context": "Когда вы официально публикуете совместное фото и объявляете миру, что вы вместе.",
         "example": "They finally did the hard launch — couple photo and everything.",
+        "task": "Они наконец выложили совместное фото — всё официально.",
     },
     {
         "word": "breadcrumbing",
@@ -397,6 +453,7 @@ WORDS = [
         "translation": "давать ложные надежды",
         "context": "Посылать редкие сигналы внимания чтобы держать человека 'на крючке', не давая ничего серьёзного.",
         "example": "He never makes plans but texts me every few weeks. Classic breadcrumbing.",
+        "task": "Он пишет раз в месяц 'как дела?' и больше ничего. Типичные ложные надежды.",
     },
     {
         "word": "orbiting",
@@ -404,6 +461,7 @@ WORDS = [
         "translation": "орбитинг / молчаливое присутствие",
         "context": "Когда кто-то перестал общаться, но всё ещё смотрит твои сторис и лайкает фото.",
         "example": "He ghosted me but still watches every single story. He's orbiting.",
+        "task": "Он перестал писать, но смотрит все мои сторис. Это странно.",
     },
     {
         "word": "side hustle",
@@ -411,6 +469,7 @@ WORDS = [
         "translation": "подработка / доп. источник дохода",
         "context": "Работа или проект в дополнение к основной занятости. Может быть фриланс, продажи, контент.",
         "example": "She does graphic design as a side hustle on weekends.",
+        "task": "По выходным он делает фото на заказ как подработку.",
     },
     {
         "word": "grind",
@@ -418,6 +477,7 @@ WORDS = [
         "translation": "пахать / усердно работать",
         "context": "Работать много и упорно, часто ради цели. 'The daily grind' — ежедневная рутина и работа.",
         "example": "I've been grinding all week to finish this project.",
+        "task": "Я пахала всю неделю чтобы сдать этот проект вовремя.",
     },
     {
         "word": "burnout",
@@ -425,6 +485,7 @@ WORDS = [
         "translation": "выгорание",
         "context": "Полное эмоциональное и физическое истощение от работы или стресса. Очень распространённое состояние.",
         "example": "I hit a wall after three months straight — total burnout.",
+        "task": "После полугода без отдыха у меня началось полное выгорание.",
     },
     {
         "word": "adulting",
@@ -432,6 +493,7 @@ WORDS = [
         "translation": "делать взрослые дела / быть взрослым",
         "context": "Шуточный глагол про ответственные взрослые дела — платить счета, убираться, готовить. Часто с иронией.",
         "example": "I spent my Saturday adulting — groceries, laundry, the whole thing.",
+        "task": "Я провела субботу как взрослая: продукты, стирка, уборка.",
     },
     {
         "word": "FOMO",
@@ -439,6 +501,7 @@ WORDS = [
         "translation": "страх упустить что-то / синдром упущенной выгоды",
         "context": "Fear Of Missing Out — тревога, что где-то происходит что-то интересное без тебя.",
         "example": "I didn't really want to go, but the FOMO was real.",
+        "task": "Я не очень хотела идти, но боялась что-то пропустить.",
     },
     {
         "word": "WFH",
@@ -446,6 +509,7 @@ WORDS = [
         "translation": "работа из дома",
         "context": "Work From Home. Говорят 'I'm WFH today' или 'WFH setup' про рабочее место дома.",
         "example": "I've been WFH for two years and I love it.",
+        "task": "Я работаю из дома уже два года и мне это очень нравится.",
     },
     {
         "word": "hit up",
@@ -453,6 +517,7 @@ WORDS = [
         "translation": "написать / связаться",
         "context": "Неформально: связаться с кем-то по телефону или в мессенджере. Немного активнее чем просто 'text'.",
         "example": "Hit me up when you're free and we'll make plans.",
+        "task": "Напиши мне когда освободишься — придумаем что-нибудь.",
     },
     {
         "word": "reach out",
@@ -460,6 +525,7 @@ WORDS = [
         "translation": "связаться / написать / обратиться",
         "context": "Более формальный способ сказать 'напишите мне'. Часто используют в деловом общении.",
         "example": "Feel free to reach out if you have any questions.",
+        "task": "Не стесняйся написать если у тебя будут вопросы.",
     },
     {
         "word": "touch base",
@@ -467,6 +533,7 @@ WORDS = [
         "translation": "коротко пообщаться / созвониться",
         "context": "Кратко обновить информацию с кем-то. Чаще в рабочем контексте.",
         "example": "Let's touch base on Monday and see where things stand.",
+        "task": "Давай созвонимся в понедельник и посмотрим как идут дела.",
     },
     {
         "word": "catch up",
@@ -474,6 +541,7 @@ WORDS = [
         "translation": "поболтать / поделиться новостями",
         "context": "Встретиться или поговорить после долгого перерыва, рассказать что произошло у каждого.",
         "example": "We need to catch up — it feels like forever since we talked.",
+        "task": "Нам надо поговорить — сто лет не виделись.",
     },
     {
         "word": "check in",
@@ -481,6 +549,7 @@ WORDS = [
         "translation": "проверить / узнать как дела",
         "context": "Написать кому-то просто чтобы убедиться, что у него всё хорошо. Выражение заботы.",
         "example": "I just wanted to check in — how are you holding up?",
+        "task": "Просто хотела узнать как ты — всё в порядке?",
     },
     {
         "word": "my bad",
@@ -488,6 +557,7 @@ WORDS = [
         "translation": "моя вина / прости / облажался",
         "context": "Быстрое неформальное признание своей ошибки. Более лёгкое, чем 'I'm sorry'.",
         "example": "Oh wait, that was Tuesday not Wednesday — my bad.",
+        "task": "Подожди, это было в пятницу, а не в четверг — моя ошибка.",
     },
     {
         "word": "no worries",
@@ -495,6 +565,7 @@ WORDS = [
         "translation": "не беспокойся / всё нормально",
         "context": "Ответ на извинения или просьбу. Значит 'ничего страшного, не парься'. Очень распространённая фраза.",
         "example": "Sorry I'm late! — No worries at all.",
+        "task": "Прости, что опоздала! — Не беспокойся, всё нормально.",
     },
     {
         "word": "fair enough",
@@ -502,6 +573,7 @@ WORDS = [
         "translation": "ладно / справедливо / принимается",
         "context": "Когда соглашаешься с чьей-то точкой зрения, даже если не совсем с ней согласен. 'Окей, понял, принято'.",
         "example": "I don't want to go either. — Fair enough, let's stay in.",
+        "task": "Я тоже не хочу идти. — Ладно, тогда остаёмся дома.",
     },
     {
         "word": "for sure",
@@ -509,6 +581,7 @@ WORDS = [
         "translation": "точно / конечно / однозначно",
         "context": "Выражение согласия или подтверждения. Очень частая фраза в американском разговорном языке.",
         "example": "Are you coming tonight? — For sure, I'll be there by eight.",
+        "task": "Ты придёшь сегодня? — Конечно, буду к восьми.",
     },
     {
         "word": "totally",
@@ -516,6 +589,7 @@ WORDS = [
         "translation": "абсолютно / полностью / да, именно",
         "context": "Используют для согласия или усиления. 'Totally agree', 'totally understand' — очень частые сочетания.",
         "example": "I totally get why you're upset.",
+        "task": "Я абсолютно понимаю почему ты расстроена.",
     },
     {
         "word": "honestly",
@@ -523,6 +597,7 @@ WORDS = [
         "translation": "честно говоря / если честно",
         "context": "Используют в начале фразы чтобы обозначить: 'сейчас скажу своё настоящее мнение'.",
         "example": "Honestly, I don't think it's worth the price.",
+        "task": "Если честно, я не думаю что это стоит своих денег.",
     },
     {
         "word": "literally",
@@ -530,6 +605,7 @@ WORDS = [
         "translation": "буквально / вообще / просто",
         "context": "Используют для эмоционального усиления — не всегда в прямом смысле. Просто выражает интенсивность.",
         "example": "I literally cannot deal with this right now.",
+        "task": "Я вообще не могу с этим сейчас справляться.",
     },
     {
         "word": "bougie",
@@ -537,6 +613,7 @@ WORDS = [
         "translation": "понтовый / с претензиями / высокого класса",
         "context": "Про человека или вещь, которая дорогая, элитная или ведёт себя как будто выше других.",
         "example": "This coffee shop is a little bougie but the lattes are worth it.",
+        "task": "Это кафе немного понтовое, но кофе там того стоит.",
     },
     {
         "word": "splurge",
@@ -544,6 +621,7 @@ WORDS = [
         "translation": "потратиться / разориться (на что-то приятное)",
         "context": "Потратить больше, чем обычно, на что-то для удовольствия. Не расточительство — скорее особое баловство.",
         "example": "I splurged on a really nice dinner for my birthday.",
+        "task": "На день рождения я позволила себе дорогой ужин в ресторане.",
     },
     {
         "word": "broke",
@@ -551,6 +629,7 @@ WORDS = [
         "translation": "без денег / на мели",
         "context": "Неформально про временное отсутствие денег. Не бедность — просто деньги закончились.",
         "example": "I can't come out this week, I'm completely broke until Friday.",
+        "task": "На этой неделе не смогу выйти — полностью без денег до пятницы.",
     },
     {
         "word": "deal",
@@ -558,6 +637,7 @@ WORDS = [
         "translation": "выгодная сделка / скидка / хорошая цена",
         "context": "'That's a great deal' — отличная цена. 'Good deal' — выгодно. Очень частое слово при шоппинге.",
         "example": "I got these boots for 30 dollars — incredible deal.",
+        "task": "Я купила это платье за полцены — отличная сделка.",
     },
     {
         "word": "hack",
@@ -565,6 +645,7 @@ WORDS = [
         "translation": "лайфхак / хитрый приём",
         "context": "Умный быстрый способ решить проблему или упростить жизнь. 'Life hack', 'cooking hack', 'travel hack'.",
         "example": "Pro hack: freeze your jeans instead of washing them.",
+        "task": "Лайфхак: положи телефон экраном вниз и тебе будет легче сосредоточиться.",
     },
     {
         "word": "procrastinate",
@@ -572,6 +653,7 @@ WORDS = [
         "translation": "прокрастинировать / откладывать на потом",
         "context": "Откладывать задачи, зная что надо делать. Очень распространённое слово в современной жизни.",
         "example": "I've been procrastinating on this email for three days.",
+        "task": "Я откладывала это письмо уже три дня.",
     },
     {
         "word": "overthink",
@@ -579,6 +661,7 @@ WORDS = [
         "translation": "слишком много думать / мысленно накрутить себя",
         "context": "Слишком долго анализировать что-то до потери сна. Часто говорят про себя с лёгким юмором.",
         "example": "I overthink everything — I spent an hour on one text.",
+        "task": "Я слишком много думаю — потратила час на одно сообщение.",
     },
     {
         "word": "spiral",
@@ -586,6 +669,7 @@ WORDS = [
         "translation": "уходить в штопор / раскрутиться",
         "context": "'Spiral into anxiety' — когда мысли уходят в негативную петлю и становится всё хуже. Эмоциональный штопор.",
         "example": "I started spiraling about everything that could go wrong.",
+        "task": "Я начала накручивать себя — думала обо всём что может пойти не так.",
     },
     {
         "word": "vent",
@@ -593,6 +677,7 @@ WORDS = [
         "translation": "выговориться / пожаловаться / выпустить пар",
         "context": "Поделиться накопившимся стрессом или недовольством. Часто говорят 'I just need to vent'.",
         "example": "Can I vent for a second? I'm so frustrated with my boss.",
+        "task": "Можно я немного пожалуюсь? Я так устала от своего начальника.",
     },
     {
         "word": "validate",
@@ -600,6 +685,7 @@ WORDS = [
         "translation": "поддержать / подтвердить чувства",
         "context": "Признать чьи-то чувства нормальными и обоснованными. Важный термин в психологии отношений.",
         "example": "I don't need advice, I just need you to validate my feelings.",
+        "task": "Мне не нужен совет — просто скажи, что мои чувства нормальны.",
     },
     {
         "word": "boundary",
@@ -607,6 +693,7 @@ WORDS = [
         "translation": "граница / рамка / личное пространство",
         "context": "Личные пределы — что ты готов принять, а что нет. 'Setting boundaries' — устанавливать границы.",
         "example": "I had to set a boundary with her — she was texting me at midnight.",
+        "task": "Мне пришлось установить границы — она писала мне в полночь.",
     },
     {
         "word": "self-care",
@@ -614,6 +701,7 @@ WORDS = [
         "translation": "забота о себе",
         "context": "Всё, что делаешь для своего физического и психического здоровья — сон, отдых, хобби, прогулки.",
         "example": "My self-care Sunday is bath, face mask, and zero plans.",
+        "task": "Мои воскресенья — это ванна, маска для лица и никаких планов.",
     },
     {
         "word": "unplug",
@@ -621,6 +709,7 @@ WORDS = [
         "translation": "отключиться / отдохнуть от гаджетов",
         "context": "Намеренно отойти от телефона, соцсетей и интернета чтобы отдохнуть.",
         "example": "I unplugged for the whole weekend and felt so much better.",
+        "task": "Я отключилась от всего на выходные и почувствовала себя намного лучше.",
     },
     {
         "word": "recharge",
@@ -628,6 +717,7 @@ WORDS = [
         "translation": "восстановиться / зарядиться",
         "context": "Отдохнуть и набраться энергии — физической или эмоциональной. Как 'перезарядить батарею'.",
         "example": "I need a quiet evening to recharge after this week.",
+        "task": "Мне нужен спокойный вечер чтобы восстановиться после этой недели.",
     },
     {
         "word": "manifesting",
@@ -635,6 +725,7 @@ WORDS = [
         "translation": "притягивать мыслями / визуализировать",
         "context": "Вера в то, что если ты достаточно сильно представляешь желаемое, это произойдёт. Тренд позитивного мышления.",
         "example": "I'm manifesting that apartment — it's mine, I can feel it.",
+        "task": "Я притягиваю эту работу — чувствую, что она уже моя.",
     },
     {
         "word": "gaslighting",
@@ -642,6 +733,7 @@ WORDS = [
         "translation": "газлайтинг / манипуляция с реальностью",
         "context": "Когда кто-то заставляет тебя сомневаться в своих собственных воспоминаниях или чувствах. Форма манипуляции.",
         "example": "He kept saying it never happened — that's textbook gaslighting.",
+        "task": "Он постоянно говорил что этого не было — это классический газлайтинг.",
     },
     {
         "word": "love bombing",
@@ -649,6 +741,7 @@ WORDS = [
         "translation": "бомбардировка любовью / чрезмерное внимание",
         "context": "Когда кто-то в начале отношений заваливает тебя вниманием и подарками — часто манипулятивная тактика.",
         "example": "He texted me 50 times a day at first. Looking back, it was love bombing.",
+        "task": "В начале он писал мне каждый час. Оглядываясь назад, это была бомбардировка любовью.",
     },
     {
         "word": "cope",
@@ -656,6 +749,7 @@ WORDS = [
         "translation": "справляться / выдерживать / переживать",
         "context": "Справляться с трудной ситуацией или эмоциями. 'Coping mechanism' — способ справиться со стрессом.",
         "example": "She copes with stress by going for long runs.",
+        "task": "Со стрессом она справляется долгими пробежками.",
     },
     {
         "word": "accountability",
@@ -663,6 +757,7 @@ WORDS = [
         "translation": "ответственность за свои поступки",
         "context": "Принятие ответственности за то, что ты сделал. 'Hold someone accountable' — призвать к ответу.",
         "example": "He never takes accountability — always someone else's fault.",
+        "task": "Он никогда не берёт на себя ответственность — всегда виноват кто-то другой.",
     },
     {
         "word": "clap back",
@@ -670,6 +765,7 @@ WORDS = [
         "translation": "ответить / дать отпор",
         "context": "Резко и остроумно ответить на критику или нападение. Не промолчать, а дать достойный ответ.",
         "example": "She clapped back at the hate comment and everyone loved it.",
+        "task": "Она дала достойный отпор на злой комментарий и все были в восторге.",
     },
     {
         "word": "call out",
@@ -677,6 +773,7 @@ WORDS = [
         "translation": "публично указать на / обвинить",
         "context": "Открыто указать на чьё-то плохое поведение — в разговоре или публично в интернете.",
         "example": "Someone finally called him out for taking credit for her work.",
+        "task": "Кто-то наконец указал ему на то, что он присваивает чужие идеи.",
     },
     {
         "word": "own it",
@@ -684,6 +781,7 @@ WORDS = [
         "translation": "принять / взять на себя / владеть ситуацией",
         "context": "Либо гордо принять что-то ('own your style'), либо взять ответственность ('own your mistakes').",
         "example": "Yes, I love cheesy pop music and I own it.",
+        "task": "Да, я люблю дешёвые мелодрамы и не стесняюсь этого.",
     },
     {
         "word": "ngl",
@@ -691,6 +789,7 @@ WORDS = [
         "translation": "не буду врать / честно говоря",
         "context": "Not gonna lie — используют чтобы признаться в чём-то немного неожиданном или честном.",
         "example": "Ngl, I was kind of hoping they'd cancel the meeting.",
+        "task": "Честно говоря, я немного надеялась что встречу отменят.",
     },
     {
         "word": "imo",
@@ -698,6 +797,7 @@ WORDS = [
         "translation": "по-моему / имхо",
         "context": "In my opinion — быстрый способ обозначить, что это твоё личное мнение, а не факт.",
         "example": "That movie was overrated imo.",
+        "task": "По-моему, этот сериал сильно переоценён.",
     },
     {
         "word": "mood",
@@ -705,6 +805,7 @@ WORDS = [
         "translation": "моё состояние / я себя так чувствую",
         "context": "Говорят одним словом в ответ на что-то, что точно описывает твоё состояние прямо сейчас.",
         "example": "— I just want to lie in bed and watch TV all day. — Mood.",
+        "task": "— Хочу просто лежать и ничего не делать весь день. — Это про меня.",
     },
     {
         "word": "I'm dead",
@@ -712,6 +813,7 @@ WORDS = [
         "translation": "умираю со смеху / это невыносимо смешно",
         "context": "Реакция на что-то очень смешное. 'I'm deceased' — усиленная версия. Никакого мрачного смысла — только юмор.",
         "example": "He tripped over his own bag walking in. I'm dead.",
+        "task": "Она упала выходя из лифта. Я умираю со смеху.",
     },
     {
         "word": "pick-me",
@@ -719,6 +821,7 @@ WORDS = [
         "translation": "тот, кто ищет одобрения унижая других",
         "context": "Человек, который выделяется тем, что говорит 'я не такая/такой как все' чтобы получить внимание.",
         "example": "She said she hates drama while stirring up drama. Classic pick-me.",
+        "task": "Она говорит, что не такая как все девушки, пока ведёт себя как все.",
     },
     {
         "word": "at this point",
@@ -726,6 +829,7 @@ WORDS = [
         "translation": "на данном этапе / уже / после всего этого",
         "context": "Используют когда ситуация зашла так далеко, что уже всё — порог пройден.",
         "example": "At this point, I'm just laughing at everything that goes wrong.",
+        "task": "После всего этого я просто смеюсь над каждой новой проблемой.",
     },
     {
         "word": "I can't even",
@@ -733,6 +837,7 @@ WORDS = [
         "translation": "я вообще не могу / это за пределами",
         "context": "Выражение сильной эмоции — удивления, смеха, возмущения. Предложение намеренно не заканчивается.",
         "example": "He showed up two hours late with no apology. I can't even.",
+        "task": "Он пришёл на два часа позже и даже не извинился. Я вообще.",
     },
     {
         "word": "rooting for",
@@ -740,6 +845,7 @@ WORDS = [
         "translation": "болеть за кого-то / желать удачи",
         "context": "Поддерживать кого-то эмоционально, желать им успеха. Очень тёплая, дружелюбная фраза.",
         "example": "I'm rooting for you — you've got this.",
+        "task": "Я болею за тебя — всё получится.",
     },
     {
         "word": "you've got this",
@@ -747,6 +853,7 @@ WORDS = [
         "translation": "ты справишься / у тебя получится",
         "context": "Поддерживающая фраза перед трудным делом. Ободрение перед испытанием.",
         "example": "Nervous about the interview? You've got this.",
+        "task": "Волнуешься перед экзаменом? У тебя всё получится.",
     },
     {
         "word": "take it easy",
@@ -754,6 +861,7 @@ WORDS = [
         "translation": "не напрягайся / расслабься / береги себя",
         "context": "Пожелание при прощании — 'не переутомляйся', или совет — 'успокойся, не переживай так'.",
         "example": "Take it easy this weekend — you've been working non-stop.",
+        "task": "Отдохни на выходных — ты работала без остановки всю неделю.",
     },
     {
         "word": "hang out",
@@ -761,13 +869,7 @@ WORDS = [
         "translation": "тусоваться / проводить время",
         "context": "Неформально проводить время вместе без конкретной цели. Просто быть рядом.",
         "example": "We didn't do anything special — just hung out at her place.",
-    },
-    {
-        "word": "throw off",
-        "part_of_speech": "verb",
-        "translation": "выбить из колеи / нарушить планы",
-        "context": "Когда что-то неожиданное нарушает твой ритм или концентрацию.",
-        "example": "That one comment threw me off for the whole day.",
+        "task": "Мы ничего особенного не делали — просто тусовались у неё дома.",
     },
     {
         "word": "pull off",
@@ -775,6 +877,7 @@ WORDS = [
         "translation": "потянуть / суметь сделать",
         "context": "Успешно выполнить что-то сложное или рискованное. 'She pulled it off' — у неё получилось.",
         "example": "I didn't think he could pull off that look, but he did.",
+        "task": "Я не думала, что она справится с этим за один день, но у неё получилось.",
     },
     {
         "word": "go-to",
@@ -782,6 +885,7 @@ WORDS = [
         "translation": "любимый / проверенный / первый выбор",
         "context": "То, к чему ты обращаешься в первую очередь. 'My go-to restaurant', 'my go-to excuse'.",
         "example": "This is my go-to playlist when I need to focus.",
+        "task": "Это мой любимый плейлист когда нужно сосредоточиться.",
     },
     {
         "word": "obsessed",
@@ -789,6 +893,7 @@ WORDS = [
         "translation": "без ума / влюблён / не могу остановиться",
         "context": "Очень сильное положительное увлечение чем-то. 'I'm obsessed with this show' — не могу оторваться.",
         "example": "I'm obsessed with this new restaurant — been there four times.",
+        "task": "Я без ума от этого сериала — уже третий раз пересматриваю.",
     },
     {
         "word": "underrated",
@@ -796,6 +901,7 @@ WORDS = [
         "translation": "недооценённый",
         "context": "Что-то действительно хорошее, которое не получило заслуженного признания.",
         "example": "That movie is so underrated — nobody talks about it.",
+        "task": "Этот альбом очень недооценённый — почти никто о нём не говорит.",
     },
     {
         "word": "overrated",
@@ -803,13 +909,7 @@ WORDS = [
         "translation": "переоценённый",
         "context": "Что-то, о чём говорят больше, чем оно того стоит. Не соответствует ожиданиям.",
         "example": "Honestly, brunch is kind of overrated. It's just breakfast but late.",
-    },
-    {
-        "word": "grown",
-        "part_of_speech": "adjective",
-        "translation": "взрослый / зрелый",
-        "context": "'I'm a grown adult' — я взрослый человек и сам принимаю решения. Подчёркивает зрелость и самостоятельность.",
-        "example": "I can eat dessert for dinner. I'm a grown adult.",
+        "task": "Если честно, этот ресторан немного переоценён.",
     },
     {
         "word": "normalize",
@@ -817,55 +917,7 @@ WORDS = [
         "translation": "нормализовать / сделать нормой",
         "context": "Сделать что-то приемлемым или привычным. 'Normalize taking breaks' — давайте сделаем это нормой.",
         "example": "Can we normalize saying no without a long explanation?",
-    },
-    {
-        "word": "invest",
-        "part_of_speech": "verb",
-        "translation": "вкладываться / уделять время и силы",
-        "context": "Не только про деньги — вкладывать время, энергию в отношения, работу, себя.",
-        "example": "She invested so much in that friendship and got nothing back.",
-    },
-    {
-        "word": "low-maintenance",
-        "part_of_speech": "adjective",
-        "translation": "неприхотливый / простой в общении",
-        "context": "Про человека или вещь, которые не требуют много внимания, усилий или ухода. Комплимент.",
-        "example": "He's so low-maintenance — never complains, always flexible.",
-    },
-    {
-        "word": "high-maintenance",
-        "part_of_speech": "adjective",
-        "translation": "требовательный / капризный",
-        "context": "Тот, кто требует много внимания, усилий и терпения. Может быть и про людей, и про вещи.",
-        "example": "That car is beautiful but super high-maintenance.",
-    },
-    {
-        "word": "disconnect",
-        "part_of_speech": "verb / noun",
-        "translation": "разрыв / несовпадение / отключиться",
-        "context": "Либо намеренно отдохнуть от мира (disconnect from work), либо несоответствие ожиданий ('there's a disconnect').",
-        "example": "There's a disconnect between what he says and what he does.",
-    },
-    {
-        "word": "hyped",
-        "part_of_speech": "adjective",
-        "translation": "возбуждённый / на подъёме / в предвкушении",
-        "context": "Очень воодушевлён и взволнован чем-то предстоящим. Высокий уровень энергии и ожидания.",
-        "example": "I'm so hyped for this concert — I've been waiting six months.",
-    },
-    {
-        "word": "lowball",
-        "part_of_speech": "verb",
-        "translation": "занизить цену / предложить слишком мало",
-        "context": "Предложить намеренно заниженную цену или условия. Часто при переговорах о зарплате или продажах.",
-        "example": "They lowballed me on the offer — I countered with double.",
-    },
-    {
-        "word": "pushback",
-        "part_of_speech": "noun",
-        "translation": "сопротивление / возражение",
-        "context": "Когда кто-то отказывается принять идею или решение и высказывает несогласие.",
-        "example": "The new policy got a lot of pushback from the team.",
+        "task": "Давайте сделаем нормой брать выходной без чувства вины.",
     },
     {
         "word": "on the same page",
@@ -873,20 +925,7 @@ WORDS = [
         "translation": "понимать друг друга / быть в одном контексте",
         "context": "Убедиться, что все понимают ситуацию одинаково. Очень частая фраза в работе и отношениях.",
         "example": "Let's make sure we're on the same page before the meeting.",
-    },
-    {
-        "word": "circle back",
-        "part_of_speech": "verb",
-        "translation": "вернуться к этому позже",
-        "context": "Вернуться к теме позже. Очень типичная офисная фраза — может звучать как уход от темы.",
-        "example": "Let's circle back to this after we hear from the client.",
-    },
-    {
-        "word": "bandwidth",
-        "part_of_speech": "noun",
-        "translation": "ресурсы / время и силы",
-        "context": "Не только технический термин — про способность брать на себя задачи. 'I don't have the bandwidth' = у меня нет на это сил/времени.",
-        "example": "I can't take on another project — I just don't have the bandwidth.",
+        "task": "Давай убедимся, что мы одинаково понимаем ситуацию перед встречей.",
     },
     {
         "word": "heads up",
@@ -894,6 +933,15 @@ WORDS = [
         "translation": "предупреждение / предварительная информация",
         "context": "Заранее предупредить кого-то о чём-то. 'Just a heads up' — просто хочу предупредить тебя заранее.",
         "example": "Just a heads up — the meeting got moved to 3pm.",
+        "task": "Просто предупреждаю — встреча перенесена на три часа.",
+    },
+    {
+        "word": "bandwidth",
+        "part_of_speech": "noun",
+        "translation": "ресурсы / время и силы",
+        "context": "Не только технический термин — про способность брать на себя задачи. 'I don't have the bandwidth' = у меня нет на это сил/времени.",
+        "example": "I can't take on another project — I just don't have the bandwidth.",
+        "task": "Я не могу взять ещё один проект — у меня просто нет на это сил.",
     },
     {
         "word": "loop in",
@@ -901,5 +949,6 @@ WORDS = [
         "translation": "включить в переписку / поставить в копию",
         "context": "Добавить кого-то в разговор, письмо или обсуждение чтобы он был в курсе.",
         "example": "Can you loop in Sarah? She needs to know about this.",
+        "task": "Можешь добавить Машу в переписку? Ей нужно быть в курсе.",
     },
 ]
