@@ -2,9 +2,9 @@ name: Daily English Word
 
 on:
   schedule:
-    # Каждый день в 9:00 по Москве (UTC+3 = 06:00 UTC)
-    # Чтобы изменить время: https://crontab.guru
-    - cron: '0 6 * * *'
+    # Каждый день в 9:23 по Москве (UTC+3 = 06:23 UTC)
+    # Чтобы избежать задержек запуска в ровный час (:00) на GitHub
+    - cron: '23 6 * * *'
   workflow_dispatch:  # Кнопка ручного запуска для теста
 
 jobs:
